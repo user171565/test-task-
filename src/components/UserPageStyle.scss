@@ -1,0 +1,79 @@
+.user-form {
+  margin: 40px auto;
+  padding: 20px;
+  h2 {
+    display: flex;
+    align-items: center;
+
+    .buttonAdd {
+      margin-left: 15px;
+    }
+  }
+
+  .hint {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 30px;
+  }
+
+  .account-card {
+    margin-bottom: 16px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+  }
+
+  .error .el-input__wrapper {
+    border: 1px solid #f56c6c;
+    box-shadow: 0 0 0 1px #f56c6c inset;
+    border-radius: 6px;
+  }
+
+  .el-form-item__content {
+    margin: 0;
+    width: 170px;
+  }
+
+  .labels-wrapper {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+  }
+
+  @media (max-width: 980px) {
+    .el-form-item__content {
+      width: 120px;
+    }
+  }
+  @media (max-width: 724px) {
+    .el-form-item__content {
+      width: 100px;
+    }
+  }
+
+  @media (max-width: 628px) {
+    .account-card {
+      grid-template-columns: repeat(1, 1fr);
+    }
+    .account-card-elements:nth-child(3) {
+      grid-column: 1 !important;
+    }
+    .labels-wrapper {
+      display: none;
+    }
+  }
+}
